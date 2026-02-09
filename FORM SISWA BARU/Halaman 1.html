@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>SMK Negeri 1 Boyolangu</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #0f766e, #1e40af);
+            color: #fff;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .header img {
+            width: 120px;
+            margin-bottom: 15px;
+        }
+
+        .header h1 {
+            margin: 10px 0;
+            font-size: 28px;
+        }
+
+        .motto {
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        /* CARD */
+        .card {
+            background: rgba(255,255,255,0.12);
+            border-radius: 14px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+            border-left: 5px solid #22c55e;
+            padding-left: 10px;
+        }
+
+        /* GRID */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        ul {
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 6px;
+        }
+
+        /* SOSIAL */
+        .sosial p {
+            margin: 5px 0;
+        }
+
+        /* BUTTON */
+        .btn {
+            display: inline-block;
+            background: #22c55e;
+            color: #000;
+            padding: 14px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #16a34a;
+            color: #fff;
+        }
+
+        .btn-area {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            font-size: 13px;
+            opacity: 0.8;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="header">
+        <img src="LOGO ESEMKITA.png" alt="Logo SMKN 1 Boyolangu">
+        <h1>SMK Negeri 1 Boyolangu</h1>
+        <p class="motto">“Berdedikasi, Berkarakter, Berketerampilan Unggul”</p>
+    </div>
+
+    <!-- INFO SEKOLAH -->
+    <div class="card">
+        <h2>Profil Sekolah</h2>
+        <p>
+            SMK Negeri 1 Boyolangu adalah sekolah kejuruan yang berfokus pada
+            pengembangan keterampilan, karakter, dan kesiapan kerja siswa
+            di bidang teknologi, bisnis, dan industri kreatif.
+        </p>
+        <p>
+            Alamat: Jl. Ki Mangunsarkoro VI/3, Beji, Boyolangu, Tulungagung
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Program Keahlian</h2>
+        <div class="grid">
+            <ul>
+                <li>Teknik Kimia Industri</li>
+                <li>Rekayasa Perangkat Lunak</li>
+                <li>Teknik Jaringan dan Komputer</li>
+                <li>Bisnis Digital</li>
+                <li>Manajemen Perkantoran</li>
+            </ul>
+            <ul>
+                <li>Akuntansi</li>
+                <li>Usaha Layanan Wisata</li>
+                <li>Desain Komunikasi Visual</li>
+                <li>Broadcasting & Perfilman</li>
+                <li>Animasi</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="card sosial">
+        <h2>Media Sosial & Kontak</h2>
+
+        <p><b>Instagram:</b> @smkn1_boyolangu</p>
+        <p><b>Facebook:</b> Esemkita</p>
+        <p><b>YouTube:</b> SMKN 1 BOYOLANGU</p>
+        <p><b>Email:</b> smkn1boyolangu@yahoo.co.id</p>
+        <p><b>Telepon:</b> (0355) 323021</p>
+    </div>
+
+    <div class="btn-area">
+        <a href="formpendaftaran.html" class="btn">
+            Daftar Siswa Baru
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pendaftaran Siswa Baru</title>
+    <link rel="stylesheet" href="cssform.css">
+</head>
+<body>
+
+<div class="bg">
+
+    <div class="header">
+        <img src="LOGO ESEMKITA.png" alt="Logo Sekolah">
+       <h1>
+    FORM PENDAFTARAN SISWA BARU<br>
+    <span class="nama-sekolah">SMK NEGERI 1 BOYOLANGU</span>
+        </h1>
+
+        <img src="logo jatim.png" alt="Logo Provinsi">
+    </div>
+
+    <div class="form-box">
+
+        <form action="halaman 2.php" method="POST">
+
+            <fieldset>
+                <legend>Data Siswa</legend>
+
+                <label>Nama Lengkap</label>
+                <input type="text" name="nama">
+
+                <label>NISN</label>
+                <input type="number" name="nisn">
+
+                <label>Tempat Lahir</label>
+                <input type="text" name="tempat_lahir">
+
+                <label>Tanggal Lahir</label>
+                <input type="date" name="tanggal_lahir">
+
+                <label>Jenis Kelamin</label>
+                <input type="radio" name="jk" value="Laki-laki"> Laki-laki
+                <input type="radio" name="jk" value="Perempuan"> Perempuan
+
+                <label>Agama</label>
+                <select name="agama">
+                    <option value="">-- Pilih Agama --</option>
+                    <option>Islam</option>
+                    <option>Kristen</option>
+                    <option>Katolik</option>
+                    <option>Hindu</option>
+                    <option>Buddha</option>
+                    <option>Konghucu</option>
+                </select>
+
+                <label>Alamat Lengkap</label>
+                <textarea name="alamat" rows="3"></textarea>
+
+                <label>Nomor HP Siswa</label>
+                <input type="text" name="hp_siswa">
+
+                <label>Email Siswa</label>
+                <input type="email" name="email">
+            </fieldset>
+
+            <fieldset>
+                <legend>Data Sekolah Asal</legend>
+
+                <label>Asal Sekolah</label>
+                <input type="text" name="asal_sekolah">
+
+                <label>Tahun Lulus</label>
+                <input type="number" name="tahun_lulus">
+
+                <label>Rata-rata Nilai Ujian</label>
+                <input type="number" name="nilai">
+            </fieldset>
+
+            <fieldset>
+                <legend>Pilihan Jurusan & Ekstrakurikuler</legend>
+
+                <label>Pilihan Jurusan</label>
+                <select name="jurusan">
+                    <option value="">-- Pilih Jurusan --</option>
+                    <option>PPLG</option>
+               ..     <option>TJKT</option>
+                    <option>DKV</option>
+                    <option>BDP</option>
+                </select>
+
+                <label>Ekstrakurikuler</label>
+                <input type="checkbox" name="ekskul[]" value="Pramuka"> Pramuka<br>
+                <input type="checkbox" name="ekskul[]" value="Futsal"> Futsal<br>
+                <input type="checkbox" name="ekskul[]" value="Paskibra"> Paskibra<br>
+                <input type="checkbox" name="ekskul[]" value="Broadcasting"> Broadcasting<br>
+                <input type="checkbox" name="ekskul[]" value="IT Club"> IT Club<br>
+                <input type="checkbox" name="ekskul[]" value="Musik"> Musik
+            </fieldset>
+
+            <fieldset>
+                <legend>Data Orang Tua</legend>
+
+                <label>Nama Ayah</label>
+                <input type="text" name="nama_ayah">
+
+                <label>Pekerjaan Ayah</label>
+                <input type="text" name="kerja_ayah">
+
+                <label>Nama Ibu</label>
+                <input type="text" name="nama_ibu">
+
+                <label>Pekerjaan Ibu</label>
+                <input type="text" name="kerja_ibu">
+
+                <label>Nomor HP Orang Tua</label>
+                <input type="text" name="hp_ortu">
+            </fieldset>
+
+            <button type="submit">Daftar Sekarang</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
